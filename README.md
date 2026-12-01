@@ -1,7 +1,7 @@
 # Hi, I'm Ilias Amrani
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Cybersecurity Profile Banner"/>
+  <img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/c3999e81-09a2-49ef-bc3b-0f0894c5f7b4" />
 </p>
 
 <p align="center">
