@@ -167,7 +167,6 @@ Academic security audit of an intentionally vulnerable host.
 - **Networking Basics** — Cisco Networking Academy
 - **Databases and SQL for Data Science with Python** — IBM
 - **DevOps on AWS** — Amazon Web Services
-- **Project Management** — *issuer to confirm*
 
 ## 🗣️ Languages
 
