@@ -1,4 +1,4 @@
-# Hi, I'm Ilias Amrani
+# Hi, I'm Ilias! 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=SOC+%26+Blue+Team;Detection+Engineering+%26+DFIR;Security+Automation;Building+Hands-on+Cybersecurity+Labs" alt="Typing SVG"/>
