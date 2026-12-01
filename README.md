@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ilias Amrani</h1>
+<h1 align="center">Hi, I'm Ilias Amrani 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -17,17 +17,17 @@
 </p>
 
 > [!NOTE]
-> **Open to a PFE internship** in SOC operations, detection engineering or network security, **starting February 2027**.
+> 🎯 **Open to a PFE internship** in SOC operations, detection engineering or network security, **starting February 2027**.
 
 ---
 
-## About Me
+## 🛡️ About Me
 
 I'm a final-year engineering student at **ENSA Oujda**, specializing in **Management and Governance of Information Systems (MGSI)**, with a focus on blue-team security.
 
 I build home labs that cover the full defensive loop: collecting endpoint and network telemetry, writing detections, validating them against simulated attacks, and automating enrichment, triage and case management. I also work through DFIR investigations on Hack The Box Sherlocks and CyberDefenders to practice log, artifact and traffic analysis.
 
-**Areas of focus**
+**🔍 Areas of focus**
 - SOC operations and blue team
 - Security monitoring and threat detection
 - Digital forensics and incident response (DFIR)
@@ -36,9 +36,9 @@ I build home labs that cover the full defensive loop: collecting endpoint and ne
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### [ISO 27001-Aligned AI-SOC](https://github.com/ilias404/ISO-27001-Aligned-AI-SOC)
+### 🤖 [ISO 27001-Aligned AI-SOC](https://github.com/ilias404/ISO-27001-Aligned-AI-SOC)
 AI-augmented SOC lab integrating Wazuh, n8n and DFIR-IRIS, designed with ISO 27001/27005 governance in mind.
 - IOC enrichment through VirusTotal and AbuseIPDB
 - AI-assisted Tier 1 alert triage using Groq (Llama 3.1)
@@ -47,7 +47,7 @@ AI-augmented SOC lab integrating Wazuh, n8n and DFIR-IRIS, designed with ISO 270
 
 `Wazuh` `n8n` `DFIR-IRIS` `VirusTotal` `AbuseIPDB` `LLM` `ISO 27001/27005`
 
-### [Active Directory Splunk Lab](https://github.com/ilias404/Active-Directory-Project-Splunk)
+### 📡 [Active Directory Splunk Lab](https://github.com/ilias404/Active-Directory-Project-Splunk)
 Detection lab monitoring an Active Directory environment with centralized Windows and Linux telemetry.
 - Sysmon endpoint visibility forwarded to Splunk
 - 20+ SPL detection rules mapped to MITRE ATT&CK
@@ -55,7 +55,7 @@ Detection lab monitoring an Active Directory environment with centralized Window
 
 `Splunk` `SPL` `Sysmon` `Active Directory` `Atomic Red Team` `MITRE ATT&CK`
 
-### [SOC Automation Project](https://github.com/ilias404/SOC-Automation-Project)
+### ⚙️ [SOC Automation Project](https://github.com/ilias404/SOC-Automation-Project)
 End-to-end alert-to-case pipeline reducing manual ticket handling.
 - Automated alert classification and severity scoring
 - VirusTotal IOC enrichment
@@ -63,7 +63,7 @@ End-to-end alert-to-case pipeline reducing manual ticket handling.
 
 `Sysmon` `Wazuh` `Shuffle` `TheHive` `VirusTotal`
 
-### [Hack The Box Sherlocks](https://github.com/ilias404/HTB-Sherlocks)
+### 🕵️ [Hack The Box Sherlocks](https://github.com/ilias404/HTB-Sherlocks)
 Write-ups of defensive and DFIR investigations.
 - Windows Event Logs and Sysmon analysis
 - NTFS artifacts (`$MFT`, `$J`) and Linux auth/application logs
@@ -71,7 +71,7 @@ Write-ups of defensive and DFIR investigations.
 
 `DFIR` `Windows Event Logs` `Sysmon` `NTFS` `Wireshark` `MITRE ATT&CK`
 
-### [CyberDefenders](https://github.com/ilias404/CyberDefenders)
+### 🔬 [CyberDefenders](https://github.com/ilias404/CyberDefenders)
 Write-ups of network forensics and incident investigation labs.
 - Wireshark/PCAP and HTTP traffic analysis
 - XSS, session hijacking and directory traversal investigation
@@ -79,7 +79,7 @@ Write-ups of network forensics and incident investigation labs.
 
 `Wireshark` `PCAP` `Network Forensics` `Web Attacks`
 
-### [Site-to-Site VPN Lab](https://github.com/ilias404/Site-to-Site-VPN-Implementation-with-pfSense-on-GNS3)
+### 🔐 [Site-to-Site VPN Lab](https://github.com/ilias404/Site-to-Site-VPN-Implementation-with-pfSense-on-GNS3)
 Secure interconnection of two remote networks with pfSense on GNS3.
 - Site-to-site IPsec tunnel between remote sites
 - Network segmentation and routing
@@ -87,7 +87,7 @@ Secure interconnection of two remote networks with pfSense on GNS3.
 
 `pfSense` `IPsec` `GNS3` `Firewalling` `NAT`
 
-### [Metasploitable 2 – Vulnerability Assessment](https://github.com/ilias404/Metasploitable)
+### 🎯 [Metasploitable 2 – Vulnerability Assessment](https://github.com/ilias404/Metasploitable)
 Academic security audit of an intentionally vulnerable host.
 - Nmap reconnaissance and service enumeration
 - Vulnerability identification and exploitation with Metasploit
@@ -96,7 +96,7 @@ Academic security audit of an intentionally vulnerable host.
 `Nmap` `Metasploit` `Vulnerability Assessment` `Linux`
 
 <details>
-<summary><b>Other academic projects</b></summary>
+<summary><b>📂 Other academic projects</b></summary>
 <br>
 
 - [Quality of Service Project](https://github.com/ilias404/Quality-of-Service-Project)
@@ -107,9 +107,9 @@ Academic security audit of an intentionally vulnerable host.
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-**Cybersecurity & Blue Team**
+**🛡️ Cybersecurity & Blue Team**
 
 <p>
   <img src="https://img.shields.io/badge/Wazuh-1A1B27?style=for-the-badge" alt="Wazuh" />
@@ -125,7 +125,7 @@ Academic security audit of an intentionally vulnerable host.
   <img src="https://img.shields.io/badge/MITRE_ATT%26CK-1A1B27?style=for-the-badge" alt="MITRE ATT&CK" />
 </p>
 
-**Networking & Infrastructure**
+**🌐 Networking & Infrastructure**
 
 <p>
   <img src="https://img.shields.io/badge/Linux-1A1B27?style=for-the-badge&logo=linux&logoColor=7DCFFF" alt="Linux" />
@@ -139,7 +139,7 @@ Academic security audit of an intentionally vulnerable host.
   <img src="https://img.shields.io/badge/VirtualBox-1A1B27?style=for-the-badge&logo=virtualbox&logoColor=7DCFFF" alt="VirtualBox" />
 </p>
 
-**Programming & Automation**
+**💻 Programming & Automation**
 
 <p>
   <img src="https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&logo=python&logoColor=7DCFFF" alt="Python" />
@@ -156,11 +156,11 @@ Academic security audit of an intentionally vulnerable host.
 
 ---
 
-## Education
+## 🎓 Education
 
 - **ENSA Oujda** — Engineering Degree, Management and Governance of Information Systems (MGSI) · *expected 2027*
 
-## Certifications
+## 🏅 Certifications
 
 <!-- Verify each official title, issuer and date against your Coursera / Credly / Cisco NetAcad records before publishing. -->
 - **Google Cybersecurity Professional Certificate** — Google
@@ -169,17 +169,21 @@ Academic security audit of an intentionally vulnerable host.
 - **DevOps on AWS** — Amazon Web Services
 - **Project Management** — *issuer to confirm*
 
-## Languages
+## 🗣️ Languages
 
 Arabic · French · English · Spanish · German · Japanese
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ilias404&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilias404&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=html,css,hack,php" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ilias404&theme=tokyonight" alt="GitHub profile details" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilias404&theme=tokyonight" alt="GitHub stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ilias404&theme=tokyonight" alt="Top languages" width="49%" />
 </p>
 
 <p align="center">
@@ -189,5 +193,5 @@ Arabic · French · English · Spanish · German · Japanese
 ---
 
 <p align="center">
-  <i>Building detections, automating response, and learning from every investigation.</i>
+  <i>🔎 Building detections, automating response, and learning from every investigation.</i>
 </p>
