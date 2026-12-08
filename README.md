@@ -47,6 +47,22 @@ AI-augmented SOC lab integrating Wazuh, n8n and DFIR-IRIS, designed with ISO 270
 
 `Wazuh` `n8n` `DFIR-IRIS` `VirusTotal` `AbuseIPDB` `LLM` `ISO 27001/27005`
 
+### 🕵️ [Hack The Box Sherlocks](https://github.com/ilias404/HTB-Sherlocks)
+Write-ups of defensive and DFIR investigations.
+- Windows Event Logs and Sysmon analysis
+- NTFS artifacts (`$MFT`, `$J`) and Linux auth/application logs
+- PCAP analysis, attack timeline reconstruction and MITRE ATT&CK mapping
+
+`DFIR` `Windows Event Logs` `Sysmon` `NTFS` `Wireshark` `MITRE ATT&CK`
+
+### 🎯 [Metasploitable 2 – Vulnerability Assessment](https://github.com/ilias404/Metasploitable)
+Academic security audit of an intentionally vulnerable host.
+- Nmap reconnaissance and service enumeration
+- Vulnerability identification and exploitation with Metasploit
+- Findings report with remediation recommendations
+
+`Nmap` `Metasploit` `Vulnerability Assessment` `Linux`
+
 ### 📡 [Active Directory Splunk Lab](https://github.com/ilias404/Active-Directory-Project-Splunk)
 Detection lab monitoring an Active Directory environment with centralized Windows and Linux telemetry.
 - Sysmon endpoint visibility forwarded to Splunk
@@ -62,14 +78,6 @@ End-to-end alert-to-case pipeline reducing manual ticket handling.
 - Automatic investigation case creation in TheHive
 
 `Sysmon` `Wazuh` `Shuffle` `TheHive` `VirusTotal`
-
-### 🕵️ [Hack The Box Sherlocks](https://github.com/ilias404/HTB-Sherlocks)
-Write-ups of defensive and DFIR investigations.
-- Windows Event Logs and Sysmon analysis
-- NTFS artifacts (`$MFT`, `$J`) and Linux auth/application logs
-- PCAP analysis, attack timeline reconstruction and MITRE ATT&CK mapping
-
-`DFIR` `Windows Event Logs` `Sysmon` `NTFS` `Wireshark` `MITRE ATT&CK`
 
 ### 🔬 [CyberDefenders](https://github.com/ilias404/CyberDefenders)
 Write-ups of network forensics and incident investigation labs.
@@ -87,13 +95,7 @@ Secure interconnection of two remote networks with pfSense on GNS3.
 
 `pfSense` `IPsec` `GNS3` `Firewalling` `NAT`
 
-### 🎯 [Metasploitable 2 – Vulnerability Assessment](https://github.com/ilias404/Metasploitable)
-Academic security audit of an intentionally vulnerable host.
-- Nmap reconnaissance and service enumeration
-- Vulnerability identification and exploitation with Metasploit
-- Findings report with remediation recommendations
 
-`Nmap` `Metasploit` `Vulnerability Assessment` `Linux`
 
 <details>
 <summary><b>📂 Other academic projects</b></summary>
