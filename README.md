@@ -61,7 +61,7 @@ Academic security audit of an intentionally vulnerable host.
 - Vulnerability identification and exploitation with Metasploit
 - Findings report with remediation recommendations
 
-`Nmap` `Metasploit` `Vulnerability Assessment` `Linux`
+`Pentesting` `Nmap` `Metasploit` `Vulnerability Assessment` `Linux`
 
 ### 📡 [Active Directory Splunk Lab](https://github.com/ilias404/Active-Directory-Project-Splunk)
 Detection lab monitoring an Active Directory environment with centralized Windows and Linux telemetry.
