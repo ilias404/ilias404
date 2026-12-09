@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ilias Amrani 👋</h1>
+<h1 align="center">Hi, I'm Ilias 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
